@@ -1,0 +1,649 @@
+RAG EVALUATION QUERIES — LABELING REFERENCE
+===============================================================================================
+
+For each query, decide which listed papers are RELEVANT.
+Relevant = the paper meaningfully addresses the query.
+
+Send me labels in this format:
+  query_id <N>: relevant paper_ids = <id1>, <id2>, ...
+  (or 'none' if no listed paper is relevant)
+
+-----------------------------------------------------------------------------------------------
+[query_id 1] What is retrieval-augmented generation and how does it work?
+-----------------------------------------------------------------------------------------------
+  TF-IDF top-5:
+    #1 [2606.20113] score=0.124 | When Does Streaming Tool Use Help? Characterizing Tool-Intent Stabilization in Streaming Retrieval-A
+    #2 [2608.26379] score=0.107 | Assessing the Downstream Utility of Evidence-Aware Retrieval in RAG
+    #3 [2606.29377] score=0.103 | Diagnosing and Repairing Factual Errors in RAG under Budget Constraints
+    #4 [2610.04642] score=0.096 | Grounding Probes: Generator-Independent Hallucination Detection from Observer Model Hidden States
+    #5 [2609.18437] score=0.062 | When RAG Doesn't Help: LLMs for Plausible Material Prediction of Vehicle Components
+  Semantic top-5:
+    #1 [2611.30181] score=0.685 | Retrieval-Augmented Generation in the Agentic Era: Tradition, Present, and Prospect
+    #2 [2607.11267] score=0.568 | Enhancing LLMs through human feedback: a journey towards self-improvement
+    #3 [2611.02810] score=0.561 | TRIO: Task Refinement with Individual Optimization for Retrieval-Augmented Generation
+    #4 [2608.21702] score=0.557 | From Association to Causation: Improving Retrieval Precision of Retrieval-Augmented Generation via C
+    #5 [2606.04127] score=0.550 | When Retrieval Doesn't Help: A Large-Scale Study of Biomedical RAG
+
+-----------------------------------------------------------------------------------------------
+[query_id 2] How does RAG reduce hallucination in large language models?
+-----------------------------------------------------------------------------------------------
+  TF-IDF top-5:
+    #1 [2606.06748] score=0.185 | Evidence Graph Consistency in Retrieval-Augmented Generation: A Model-Dependent Analysis of Hallucin
+    #2 [2609.30337] score=0.098 | Parameters vs. Context: TRACE Fine-Tuning for Robust Retrieval-Augmented Generation
+    #3 [2610.22615] score=0.095 | When Does Uncertainty Measure RAG Hallucination Risk?
+    #4 [2606.16629] score=0.091 | Islamic Large Language Models: From Knowledge Acquisition to Trustworthy and Hallucination-Resistant
+    #5 [2605.19341] score=0.085 | HalluWorld: A Controlled Benchmark for Hallucination via Reference World Models
+  Semantic top-5:
+    #1 [2610.23226] score=0.608 | Characterising and Analysing Retrieval-Augmented Generation Techniques
+    #2 [2606.31033] score=0.577 | CORTEX: Token-Level Hallucination Detection in RAG via Comparative Internal Representations
+    #3 [2610.18567] score=0.502 | Configuring RAG Systems: What Breaks, Where Originates, and How to Fix
+    #4 [2606.06748] score=0.496 | Evidence Graph Consistency in Retrieval-Augmented Generation: A Model-Dependent Analysis of Hallucin
+    #5 [2605.19341] score=0.489 | HalluWorld: A Controlled Benchmark for Hallucination via Reference World Models
+
+-----------------------------------------------------------------------------------------------
+[query_id 3] Dense passage retrieval for RAG systems
+-----------------------------------------------------------------------------------------------
+  TF-IDF top-5:
+    #1 [2605.24556] score=0.087 | The Multilingual Curse at the Retrieval Layer: Evidence from Amharic
+    #2 [2606.11350] score=0.087 | When More Documents Hurt RAG: Measuring and Reducing Vector Search Dilution with Domain-Scoped Retri
+    #3 [2611.22353] score=0.085 | NONSENSE: Non-Semantic Strings Expose Semanticity Gaps in Dense Retrieval
+    #4 [2612.24877] score=0.083 | Form Bias in Information Retrieval and RAG: Preferences, Mechanisms, Mitigations, and Challenges
+    #5 [2610.25575] score=0.081 | Benchmark for Structured Retrieval-Augmented Generation in Perovskite Photovoltaics
+  Semantic top-5:
+    #1 [2608.23176] score=0.535 | Evaluating Modern RAG: Textual, Multimodal, Dense, and Late Interaction Pipelines
+    #2 [2610.23226] score=0.532 | Characterising and Analysing Retrieval-Augmented Generation Techniques
+    #3 [2606.13141] score=0.527 | Rethinking RAG in Long Videos: What to Retrieve and How to Use It?
+    #4 [2609.24122] score=0.518 | Re:CAP - Auditing Retrieval Coverage in Production RAG Pipelines
+    #5 [2610.24659] score=0.512 | RAGit: Turning Document Preprocessing into an Experimental Variable for RAG
+
+-----------------------------------------------------------------------------------------------
+[query_id 4] Retrieval-augmented generation for open-domain question answering
+-----------------------------------------------------------------------------------------------
+  TF-IDF top-5:
+    #1 [2605.29606] score=0.217 | HiKEY: Hierarchical Multimodal Retrieval for Open-Domain Document Question Answering
+    #2 [2609.11572] score=0.197 | TimelyRAG: Semantic-Temporal Hybrid Retrieval for Time-Critical Question Answering in Overlapping-Ev
+    #3 [2610.20419] score=0.190 | Analyzing performance of Retrieval Augmented Generation models for Question Answering Tasks
+    #4 [2609.37171] score=0.170 | Bridging Semantic Gaps in RAG through Generated Context Knowledge Fusion
+    #5 [2611.37839] score=0.158 | A Single Pass Captures the Gain of Document Assessment in Retrieval-Augmented Generation
+  Semantic top-5:
+    #1 [2611.37839] score=0.669 | A Single Pass Captures the Gain of Document Assessment in Retrieval-Augmented Generation
+    #2 [2612.01982] score=0.668 | Evaluating Sparse, Dense, and Hybrid Retrieval-Augmented Generation for Sinhala Question Answering
+    #3 [2607.06641] score=0.655 | Healthier LLMs: Retrieval-Augmented Generation for Public Health Question Answering
+    #4 [2609.12268] score=0.649 | EAR: Entity-Aware Partitioning Approach for Retrieval-Augmented Generation Development
+    #5 [2605.30790] score=0.647 | On the impact of retrieved content representations in RAG Pipelines
+
+-----------------------------------------------------------------------------------------------
+[query_id 5] Evaluating RAG systems metrics and benchmarks
+-----------------------------------------------------------------------------------------------
+  TF-IDF top-5:
+    #1 [2606.07783] score=0.221 | Evaluating RAG Reliability under Clean, Misleading, and Mixed Retrieval
+    #2 [2611.30335] score=0.118 | MH-RAG-DIVE: Dynamic and Cost-Efficient Multi-Hop RAG Evaluation via Tree-Cached Dialogue Simulation
+    #3 [2610.16008] score=0.111 | Improving the Evaluation of Biomedical Question Answering with Few Human Preference Signals
+    #4 [2607.06641] score=0.108 | Healthier LLMs: Retrieval-Augmented Generation for Public Health Question Answering
+    #5 [2610.12975] score=0.106 | SmartSalesBench: A Resistance-Aware Multi-Turn Benchmark for Evaluating LLM Sales Agents
+  Semantic top-5:
+    #1 [2610.23226] score=0.529 | Characterising and Analysing Retrieval-Augmented Generation Techniques
+    #2 [2610.18567] score=0.500 | Configuring RAG Systems: What Breaks, Where Originates, and How to Fix
+    #3 [2610.27816] score=0.442 | RAG-NIMBF: A Non-Invasive, Modular Benchmarking Framework for Automated RAG Configuration Analysis
+    #4 [2608.03487] score=0.441 | RAG-Stack: Co-Optimizing RAG Serving Performance and Quality
+    #5 [2611.25582] score=0.419 | AutoRAGBench: A Benchmark for LLM Agents Automating RAG System Development
+
+-----------------------------------------------------------------------------------------------
+[query_id 6] RAG for medical domain question answering
+-----------------------------------------------------------------------------------------------
+  TF-IDF top-5:
+    #1 [2610.20419] score=0.162 | Analyzing performance of Retrieval Augmented Generation models for Question Answering Tasks
+    #2 [2609.11572] score=0.157 | TimelyRAG: Semantic-Temporal Hybrid Retrieval for Time-Critical Question Answering in Overlapping-Ev
+    #3 [2606.25338] score=0.140 | Hybrid-IR: Dual-Path Hybrid Retrieval with Iterative Reasoning for Complex Medical Question Answerin
+    #4 [2605.29606] score=0.137 | HiKEY: Hierarchical Multimodal Retrieval for Open-Domain Document Question Answering
+    #5 [2605.17101] score=0.128 | SEMA-RAG: A Self-Evolving Multi-Agent Retrieval-Augmented Generation Framework for Medical Reasoning
+  Semantic top-5:
+    #1 [2606.04127] score=0.602 | When Retrieval Doesn't Help: A Large-Scale Study of Biomedical RAG
+    #2 [2610.23588] score=0.584 | Enhancing RAG-based Medical VQA with Gated Multimodal Representations
+    #3 [2610.36335] score=0.579 | OA-RAG: Ontology-based Agentic RAG for Faithful LLM Reasoning
+    #4 [2612.28091] score=0.566 | Faithful or Silent? Evaluating Retrieval Design and Abstention Behavior in Medical Retrieval-Augment
+    #5 [2605.17101] score=0.562 | SEMA-RAG: A Self-Evolving Multi-Agent Retrieval-Augmented Generation Framework for Medical Reasoning
+
+-----------------------------------------------------------------------------------------------
+[query_id 7] Long-context retrieval-augmented generation
+-----------------------------------------------------------------------------------------------
+  TF-IDF top-5:
+    #1 [2610.08463] score=0.171 | UNREAL: Unifying Retrieval and Long-Context with a Single Model
+    #2 [2609.35831] score=0.161 | Beyond the Context Window: An Adaptive Entropy-Based Routing Framework for Hybrid Retrieval and Long
+    #3 [2606.28349] score=0.156 | HMARS: A Hierarchical Multi-Agent Memory System for Long-Context Reasoning
+    #4 [2606.20898] score=0.150 | The Token Tax of Epistemic Accuracy: Comparing RAG and Long-Context Architectures for Document-Groun
+    #5 [2611.28995] score=0.149 | S$^2$LMR: Supervised Sequential Long-Context Multi-Step Retriever
+  Semantic top-5:
+    #1 [2606.02553] score=0.640 | LongLive-RAG: A General Retrieval-Augmented Framework for Long Video Generation
+    #2 [2605.24366] score=0.630 | SA-RAG: Structuring Noisy Conversations for Retrieval-Augmented Generation
+    #3 [2605.26356] score=0.629 | In-Context Optimization for Retrieval-Augmented Generation: A Gradient-Descent Perspective
+    #4 [2605.17989] score=0.622 | Predictive Prefetching for Retrieval-Augmented Generation
+    #5 [2607.24767] score=0.608 | The Effect of Text Chunk Size on Retrieval-Augmented Generation Performance
+
+-----------------------------------------------------------------------------------------------
+[query_id 8] Hybrid sparse-dense retrieval for RAG
+-----------------------------------------------------------------------------------------------
+  TF-IDF top-5:
+    #1 [2612.01982] score=0.232 | Evaluating Sparse, Dense, and Hybrid Retrieval-Augmented Generation for Sinhala Question Answering
+    #2 [2608.02583] score=0.178 | UEmbed: Unified Sparse and Dense Multimodal Embeddings
+    #3 [2608.03860] score=0.158 | SciRet: A Compute-Aware Empirical Study of Retrieval and Reranking for Scientific RAG
+    #4 [2612.28091] score=0.135 | Faithful or Silent? Evaluating Retrieval Design and Abstention Behavior in Medical Retrieval-Augment
+    #5 [2608.15851] score=0.120 | Query Expansion Should Be Coordinated: Dense Expands, Sparse Anchors
+  Semantic top-5:
+    #1 [2606.11350] score=0.585 | When More Documents Hurt RAG: Measuring and Reducing Vector Search Dilution with Domain-Scoped Retri
+    #2 [2609.11646] score=0.571 | Your Retriever Already Knows: Distribution-Shape QPP for RAG Retrieval Sufficiency
+    #3 [2606.13141] score=0.562 | Rethinking RAG in Long Videos: What to Retrieve and How to Use It?
+    #4 [2608.00765] score=0.547 | RAGOCR: Optical Compression of Retrieval-Augmented Text via Visual Representation
+    #5 [2608.23176] score=0.538 | Evaluating Modern RAG: Textual, Multimodal, Dense, and Late Interaction Pipelines
+
+-----------------------------------------------------------------------------------------------
+[query_id 9] RAG with knowledge graphs
+-----------------------------------------------------------------------------------------------
+  TF-IDF top-5:
+    #1 [2606.26458] score=0.165 | MKG-RAG-Bench: Benchmarking Retrieval in Multimodal Knowledge Graph-Augmented Generation
+    #2 [2608.18489] score=0.140 | MissDiag: Diagnostic Evaluation of Incomplete-Knowledge Robustness in KGQA and KG-RAG
+    #3 [2609.00858] score=0.138 | Verifiable Disaster Storylines and Causal Knowledge Graphs: A Citation-Grounded Pipeline from Hetero
+    #4 [2607.22571] score=0.133 | SCAIR: Schema-Conditioned Agentic Iterative Reasoning for Enterprise Knowledge Graphs
+    #5 [2607.25959] score=0.133 | Detecting Knowledge Inconsistencies Across Text, Tables, and Knowledge Graphs
+  Semantic top-5:
+    #1 [2608.07994] score=0.611 | VDGR-RAG: Vectors, Directories, Graphs, and Reflection Are All You Need for Unified Reasoning over H
+    #2 [2611.30588] score=0.608 | SuSi-RAG: A Hybrid Graph RAG for Equipment Maintenance
+    #3 [2606.23997] score=0.590 | ChartWalker: Benchmarking the Cross-Chart RAG Task with Hierarchical Knowledge Graphs
+    #4 [2608.29753] score=0.589 | PAGE-RAG: Provenance-Aware Graph Evidence Promotion for Fixed-Budget Multi-hop Retrieval-Augmented G
+    #5 [2611.24294] score=0.588 | KnowledgeClaw: Towards Agentic Knowledge Engineering via Omnimodal Hypergraphs
+
+-----------------------------------------------------------------------------------------------
+[query_id 10] Self-RAG self-reflective retrieval-augmented generation
+-----------------------------------------------------------------------------------------------
+  TF-IDF top-5:
+    #1 [2611.25832] score=0.214 | RAVEN: A Self-RAG Based Agent for Threat Classification and Response
+    #2 [2606.31200] score=0.206 | Agentic RAG-VLM: Affordance-Aware Retrieval-Augmented Generation with Self-Reflective Planning for R
+    #3 [2606.09520] score=0.199 | Closing the Prior-Posterior Loop: Self-Reflective Molecular Design with Analysis-Driven LLM Iteratio
+    #4 [2605.17101] score=0.141 | SEMA-RAG: A Self-Evolving Multi-Agent Retrieval-Augmented Generation Framework for Medical Reasoning
+    #5 [2611.25809] score=0.133 | ALIoTh: Orchestrating Multi-Agent LLMs for Autonomous IoT Penetration Testing
+  Semantic top-5:
+    #1 [2611.30181] score=0.591 | Retrieval-Augmented Generation in the Agentic Era: Tradition, Present, and Prospect
+    #2 [2610.23226] score=0.575 | Characterising and Analysing Retrieval-Augmented Generation Techniques
+    #3 [2607.11267] score=0.554 | Enhancing LLMs through human feedback: a journey towards self-improvement
+    #4 [2610.29722] score=0.546 | Retrieval Augmented Generation Compositionality
+    #5 [2605.25480] score=0.533 | Retrieval as Reasoning: Self-Evolving Agent-Native Retrieval via LLM-Wiki
+
+-----------------------------------------------------------------------------------------------
+[query_id 11] Corrective RAG CRAG for improving retrieval quality
+-----------------------------------------------------------------------------------------------
+  TF-IDF top-5:
+    #1 [2607.14400] score=0.214 | DS@GT ARC at LongEval: Citation Integrity and Factual Grounding in Scientific QA
+    #2 [2607.10491] score=0.150 | EvidentialRAG: Quantifying and Mitigating Information Conflict in Multi-Source Retrieval-Augmented G
+    #3 [2609.34179] score=0.134 | RAGWarrant: Evidence-Preserving Governance for RAG Policy Promotion Under Quality, Cost, Latency, an
+    #4 [2610.04837] score=0.084 | CARET: Training-Free Test-Time Scaling for Repository-Level Code Completion
+    #5 [2612.21865] score=0.078 | Enhancing Transition Pattern Memorization and Generalization in Generative Recommendation
+  Semantic top-5:
+    #1 [2610.23226] score=0.542 | Characterising and Analysing Retrieval-Augmented Generation Techniques
+    #2 [2609.24122] score=0.493 | Re:CAP - Auditing Retrieval Coverage in Production RAG Pipelines
+    #3 [2606.00881] score=0.489 | Chunking Methods on Retrieval-Augmented Generation - Effectiveness Evaluation Against Computational 
+    #4 [2609.16764] score=0.488 | RECTIFY: An Interactive Workbench for Post-Evaluation RAG Diagnosis, Repair, and Verification
+    #5 [2606.07783] score=0.482 | Evaluating RAG Reliability under Clean, Misleading, and Mixed Retrieval
+
+-----------------------------------------------------------------------------------------------
+[query_id 12] RAG for code generation and programming assistance
+-----------------------------------------------------------------------------------------------
+  TF-IDF top-5:
+    #1 [2609.11023] score=0.155 | RCL: A Retrieval-Confidence Layer for Detecting Insufficient Context in Enterprise Retrieval-Augment
+    #2 [2608.23918] score=0.119 | MARS: Multi-Specialist LLM Relay System for Competitive Programming
+    #3 [2611.09791] score=0.110 | Assessing the Impact of Retrieval-Augmented Generation on Algorithmic Problem-Solving
+    #4 [2605.25572] score=0.110 | PennySynth: RAG-Driven Data Synthesis for Automated Quantum Code Generation
+    #5 [2607.26805] score=0.107 | MRCoder: An Efficient Context Selecting Approach for Repository-Level Code Generation
+  Semantic top-5:
+    #1 [2611.25582] score=0.634 | AutoRAGBench: A Benchmark for LLM Agents Automating RAG System Development
+    #2 [2612.02668] score=0.614 | Generating Assignments for Domain-Specific Programming Languages with Retrieval-Augmented Generation
+    #3 [2606.08135] score=0.565 | TICoder: A Repository-Level Code Generation Framework with Test-Driven Planning and Implementation-A
+    #4 [2609.12464] score=0.554 | Beyond Vector Similarity: Hierarchical Context-Aware Graph RAG vs Standard RAG in Enterprise Code Mi
+    #5 [2608.01927] score=0.548 | Effective and Efficient Context Retrieval via Partial Dependency Graph for Repository-Level Code Gen
+
+-----------------------------------------------------------------------------------------------
+[query_id 13] Retrieval-augmented fine-tuning of language models
+-----------------------------------------------------------------------------------------------
+  TF-IDF top-5:
+    #1 [2606.13680] score=0.231 | Learning to Reason by Analogy via Retrieval-Augmented Reinforcement Fine-Tuning
+    #2 [2610.02542] score=0.220 | How To Train Your World Model: Fine-tuning vs RAG for LM-based World Modeling
+    #3 [2606.19988] score=0.210 | Repository-Level Solidity Code Generation with Large Language Models: From Prompting to Fine-Tuning
+    #4 [2610.11727] score=0.195 | MAP4CS: A Multi-dimensional Data Pruning Framework for Efficient Code Retriever Fine-tuning
+    #5 [2609.30337] score=0.195 | Parameters vs. Context: TRACE Fine-Tuning for Robust Retrieval-Augmented Generation
+  Semantic top-5:
+    #1 [2606.04127] score=0.664 | When Retrieval Doesn't Help: A Large-Scale Study of Biomedical RAG
+    #2 [2612.07324] score=0.664 | From RAGs to rich responses. Enhancing LLM reliability through retrieval-augmented generation
+    #3 [2605.30790] score=0.652 | On the impact of retrieved content representations in RAG Pipelines
+    #4 [2605.16113] score=0.649 | DebiasRAG: A Tuning-Free Path to Fair Generation in Large Language Models through Retrieval-Augmente
+    #5 [2608.00658] score=0.648 | Select-And-Extract: A Lightweight Plugin for Retrieval-Augmented Generation
+
+-----------------------------------------------------------------------------------------------
+[query_id 14] Multi-hop reasoning with retrieval-augmented generation
+-----------------------------------------------------------------------------------------------
+  TF-IDF top-5:
+    #1 [2609.28108] score=0.256 | Dual-Hypergraph Indexing: Bridging Knowledge Islands for Multi-Hop Reasoning in Retrieval-Augmented 
+    #2 [2608.04444] score=0.228 | D$^2$F-ReAG: Dynamic Decomposition and Filtering for Multi-Hop Reasoning-Augmented Generation
+    #3 [2605.28093] score=0.186 | ConRAG: Consensus-Driven Evidence Flow for Multi-Hop Question Answering
+    #4 [2609.32327] score=0.181 | HyperReCo: Retrieving and Connecting Evidence with Hypergraph Neural Networks for LLM Multi-hop Reas
+    #5 [2608.13588] score=0.168 | IterCOMP: Reasoning-aware Adaptive Prompt Compression for Multi-hop Question Answering
+  Semantic top-5:
+    #1 [2608.04444] score=0.680 | D$^2$F-ReAG: Dynamic Decomposition and Filtering for Multi-Hop Reasoning-Augmented Generation
+    #2 [2606.30093] score=0.649 | Efficient Retrieval-Augmented Generation via Token Co-occurrence Graphs
+    #3 [2610.40409] score=0.610 | Retrieving from Your Own Mistakes: On-Policy Training of Embedding Models for Multi-Hop Retrieval-Au
+    #4 [2609.00513] score=0.608 | ISO-RAG: Isoperimetric Noise Control for Retrieval-Augmented Generation
+    #5 [2607.27136] score=0.606 | KAMR: Grounding Generation via Knowledge-Aligned Multi-hop Retrieval
+
+-----------------------------------------------------------------------------------------------
+[query_id 15] RAG for legal document analysis
+-----------------------------------------------------------------------------------------------
+  TF-IDF top-5:
+    #1 [2607.24475] score=0.171 | Robust Interpretation of Historical Documents in Knowledge Graphs Through Query Inference and Execut
+    #2 [2607.08459] score=0.132 | Conversational Retrieval and On-the-Fly Knowledge Modeling of Historical Penitentiary Repression Rec
+    #3 [2609.02954] score=0.125 | LexIssue: Benchmarking Legal Issue Identification in Chinese Civil Litigation
+    #4 [2609.15999] score=0.123 | NepKANUN: A RAG-Based Nepali Legal Assistant
+    #5 [2608.14210] score=0.117 | How Much Do Legal RAG Systems Still Hallucinate?
+  Semantic top-5:
+    #1 [2605.21071] score=0.563 | Fine-grained Claim-level RAG Benchmark for Law
+    #2 [2610.26313] score=0.550 | StrucChunk: Structure-Aware Retrieval for Legal Document RAG
+    #3 [2605.26926] score=0.537 | From Norms to Indicators (N2I-RAG): An Agentic Retrieval-Augmented Generation Framework for Legal In
+    #4 [2611.21823] score=0.526 | TUSI: A Citation-Grounded Graph-Based Benchmark for Retrieval-Augmented Generation in Persian Legal 
+    #5 [2605.30497] score=0.516 | CanLegalRAGBench: Evaluating Retrieval-Augmented Generation on Canadian Case Law
+
+-----------------------------------------------------------------------------------------------
+[query_id 16] FastRAG efficient retrieval-augmented generation
+-----------------------------------------------------------------------------------------------
+  TF-IDF top-5:
+    #1 [2606.04302] score=0.185 | LazyAttention: Efficient Retrieval-Augmented Generation with Deferred Positional Encoding
+    #2 [2606.30093] score=0.176 | Efficient Retrieval-Augmented Generation via Token Co-occurrence Graphs
+    #3 [2609.11390] score=0.171 | VikingRAG: Accurate and Token-efficient Retrieval-augmented Generation over Structured Documents
+    #4 [2611.13675] score=0.155 | OpticalRAG: Pixel-Space Compression for Token-Efficient Retrieval-Augmented Generation
+    #5 [2606.22924] score=0.118 | MythraGen: Two-Stage Retrieval Augmented Art Generation Framework
+  Semantic top-5:
+    #1 [2605.27445] score=0.668 | RAGe: A Retrieval-Augmented Generation Evaluation Framework
+    #2 [2609.11390] score=0.638 | VikingRAG: Accurate and Token-efficient Retrieval-augmented Generation over Structured Documents
+    #3 [2607.26071] score=0.635 | GuidedRAG: Semantic Steering of Retrieval-Augmented Generation
+    #4 [2605.17989] score=0.628 | Predictive Prefetching for Retrieval-Augmented Generation
+    #5 [2607.24767] score=0.621 | The Effect of Text Chunk Size on Retrieval-Augmented Generation Performance
+
+-----------------------------------------------------------------------------------------------
+[query_id 17] Retrieval-augmented generation with reranking
+-----------------------------------------------------------------------------------------------
+  TF-IDF top-5:
+    #1 [2611.35302] score=0.180 | UniCoRn: A Benchmark for Unified Compression and Reranking
+    #2 [2612.06892] score=0.149 | Reranking Misses the Bridge: Diagnosing Multi-Hop RAG Failures with Grounded-Bridge Reranking
+    #3 [2608.25115] score=0.143 | Less can be More: Relieving RAG Bottlenecks via Evidence Frontloading and Pressure-Adaptive Budgetin
+    #4 [2610.01324] score=0.142 | Evaluating Biomedical Reranking for LLM-Based Question Answering over Longitudinal Clinical Notes
+    #5 [2606.28737] score=0.141 | 5ting at SemEval-2026 Task 8: Strong End-to-End Multi-Turn RAG via LLM-Based Reranking and Faithfuln
+  Semantic top-5:
+    #1 [2611.10405] score=0.662 | Yuanbao-Reranker: Document-Grounded Synthesis and Preference Distillation for Text Reranking
+    #2 [2611.31656] score=0.660 | BRAG: Bayesian Retrieval Augmented Generation
+    #3 [2611.02810] score=0.647 | TRIO: Task Refinement with Individual Optimization for Retrieval-Augmented Generation
+    #4 [2612.28510] score=0.641 | QMMR: Quantum-Inspired Redundancy Control for Retrieval-Augmented Generation
+    #5 [2606.28737] score=0.634 | 5ting at SemEval-2026 Task 8: Strong End-to-End Multi-Turn RAG via LLM-Based Reranking and Faithfuln
+
+-----------------------------------------------------------------------------------------------
+[query_id 18] RAG for factuality and knowledge-intensive tasks
+-----------------------------------------------------------------------------------------------
+  TF-IDF top-5:
+    #1 [2607.02262] score=0.157 | CheckRLM: Effective Knowledge-Thought Coherence Checking in Retrieval-Augmented Reasoning
+    #2 [2610.39671] score=0.134 | Incentivizing Self-Learning in Large Language Models via Reinforcement Learning
+    #3 [2609.12791] score=0.123 | Cognition on Graph: Navigating Massive Knowledge Space via Cognitive Cycles and Bidirectional Graph-
+    #4 [2612.16247] score=0.120 | BadRoute: Content-Agnostic Backdoor Attacks on Vision-Language Retrieval-Augmented Generation
+    #5 [2607.22652] score=0.115 | KG2Code: Bridging Knowledge Graphs and Large Language Models via Executable Code for Question Answer
+  Semantic top-5:
+    #1 [2608.06672] score=0.575 | TA-RAG: Tone Awareness as a Design Imperative for Retrieval-Augmented Generation
+    #2 [2605.31506] score=0.561 | Evaluating Factual Density in Multi-Source RAG: A Study in Medical AI Accuracy
+    #3 [2606.07783] score=0.557 | Evaluating RAG Reliability under Clean, Misleading, and Mixed Retrieval
+    #4 [2610.36335] score=0.551 | OA-RAG: Ontology-based Agentic RAG for Faithful LLM Reasoning
+    #5 [2610.23226] score=0.540 | Characterising and Analysing Retrieval-Augmented Generation Techniques
+
+-----------------------------------------------------------------------------------------------
+[query_id 19] Retrieval-augmented generation for dialogue systems
+-----------------------------------------------------------------------------------------------
+  TF-IDF top-5:
+    #1 [2605.30107] score=0.206 | Dial HEALTHDIAL for Advice: A Multilingual and Multi-Parallel Spoken Dialogue Dataset for Knowledge-
+    #2 [2611.37484] score=0.185 | Comparing Dialogue Management Strategies with a Modular Platform for Conversational Agent Voting Adv
+    #3 [2610.32435] score=0.176 | Profile-Driven User Simulation via Reinforcement Learning with Hierarchical Rewards for Task-Oriente
+    #4 [2610.11314] score=0.167 | From Retrieval to Reconstruction: Constructing Evolvable Cognitive Memory for Long-Term Dialogue
+    #5 [2610.23618] score=0.146 | ThetreStageAI: Multi-View Retrieval-Augmented Generation for Structured Bengali Theatre Production P
+  Semantic top-5:
+    #1 [2605.24366] score=0.652 | SA-RAG: Structuring Noisy Conversations for Retrieval-Augmented Generation
+    #2 [2611.30181] score=0.632 | Retrieval-Augmented Generation in the Agentic Era: Tradition, Present, and Prospect
+    #3 [2610.37697] score=0.612 | chATLAS: A Retrieval-Augmented Conversational Assistant for the ATLAS Experiment
+    #4 [2611.30335] score=0.598 | MH-RAG-DIVE: Dynamic and Cost-Efficient Multi-Hop RAG Evaluation via Tree-Cached Dialogue Simulation
+    #5 [2608.27809] score=0.598 | LINE Conversation History Retrieval for Personal Memory RAG: Evaluating Search Representations and H
+
+-----------------------------------------------------------------------------------------------
+[query_id 20] Query expansion techniques for RAG retrieval
+-----------------------------------------------------------------------------------------------
+  TF-IDF top-5:
+    #1 [2608.15851] score=0.243 | Query Expansion Should Be Coordinated: Dense Expands, Sparse Anchors
+    #2 [2606.28367] score=0.236 | Beyond the Reranker: Do RAG Retrieval Enhancements Help Once a Strong Reranker Is Present?
+    #3 [2607.04008] score=0.148 | Candidate-Constrained Retrieval-Augmented Generation for LongEval-RAG: System Design and Empirical A
+    #4 [2609.07050] score=0.121 | Beyond One-Shot Expansion: Contrastive Evidence Exploration for Multi-Hop Retrieval
+    #5 [2605.17640] score=0.113 | MARQUIS: A Three-Stage Pipeline for Video Retrieval-Augmented Generation
+  Semantic top-5:
+    #1 [2610.23226] score=0.630 | Characterising and Analysing Retrieval-Augmented Generation Techniques
+    #2 [2609.11646] score=0.598 | Your Retriever Already Knows: Distribution-Shape QPP for RAG Retrieval Sufficiency
+    #3 [2606.00881] score=0.563 | Chunking Methods on Retrieval-Augmented Generation - Effectiveness Evaluation Against Computational 
+    #4 [2610.24659] score=0.560 | RAGit: Turning Document Preprocessing into an Experimental Variable for RAG
+    #5 [2609.24122] score=0.557 | Re:CAP - Auditing Retrieval Coverage in Production RAG Pipelines
+
+-----------------------------------------------------------------------------------------------
+[query_id 21] RAG evaluation with RAGAS framework
+-----------------------------------------------------------------------------------------------
+  TF-IDF top-5:
+    #1 [2610.00406] score=0.217 | LLM-as-a-Judge for Low-Resource Languages: Adapting Ragas and Comparative Ranking for Romanian
+    #2 [2607.01852] score=0.180 | Evaluating Chunking Strategies for Retrieval-Augmented Generation on Academic Texts
+    #3 [2607.11933] score=0.120 | Transforming LLMs into Efficient Cross-Encoders via Knowledge Distillation for RAG Reranking
+    #4 [2610.05034] score=0.116 | Agentic RAG Evaluation: Budget Allocation Across Questions, Trajectories, and Reads
+    #5 [2608.11238] score=0.116 | Towards Query-Agnostic RAG Evaluation via Query Coverage and Claim Verifiability
+  Semantic top-5:
+    #1 [2610.23226] score=0.604 | Characterising and Analysing Retrieval-Augmented Generation Techniques
+    #2 [2610.18567] score=0.512 | Configuring RAG Systems: What Breaks, Where Originates, and How to Fix
+    #3 [2611.25582] score=0.512 | AutoRAGBench: A Benchmark for LLM Agents Automating RAG System Development
+    #4 [2612.08102] score=0.511 | Automating Low-Code RAG Agent Service Operations through Diagnosis and Improvement Guidance
+    #5 [2610.24659] score=0.486 | RAGit: Turning Document Preprocessing into an Experimental Variable for RAG
+
+-----------------------------------------------------------------------------------------------
+[query_id 22] Retrieval-augmented generation with multiple documents
+-----------------------------------------------------------------------------------------------
+  TF-IDF top-5:
+    #1 [2606.14119] score=0.104 | FactoryLLM: A Safe and Open-Source AI Playground for Evaluating LLMs in Smart Factories
+    #2 [2605.27164] score=0.100 | Query Symbolically or Retrieve Semantically? A Dataset and Method for Semi-Structured Question Answe
+    #3 [2605.21082] score=0.088 | AutoRPA: Efficient GUI Automation through LLM-Driven Code Synthesis from Interactions
+    #4 [2605.28093] score=0.086 | ConRAG: Consensus-Driven Evidence Flow for Multi-Hop Question Answering
+    #5 [2610.30728] score=0.085 | Federated Graph Retrieval-Augmented Generation
+  Semantic top-5:
+    #1 [2611.30181] score=0.668 | Retrieval-Augmented Generation in the Agentic Era: Tradition, Present, and Prospect
+    #2 [2610.37697] score=0.645 | chATLAS: A Retrieval-Augmented Conversational Assistant for the ATLAS Experiment
+    #3 [2605.27445] score=0.641 | RAGe: A Retrieval-Augmented Generation Evaluation Framework
+    #4 [2607.01852] score=0.637 | Evaluating Chunking Strategies for Retrieval-Augmented Generation on Academic Texts
+    #5 [2609.11390] score=0.637 | VikingRAG: Accurate and Token-efficient Retrieval-augmented Generation over Structured Documents
+
+-----------------------------------------------------------------------------------------------
+[query_id 23] RAG for scientific literature search
+-----------------------------------------------------------------------------------------------
+  TF-IDF top-5:
+    #1 [2609.19601] score=0.169 | FootprintRAG: Visual Analytics for Evidence Context Refinement in RAG-based Scientific Literature Ex
+    #2 [2611.19862] score=0.161 | Bioformer-RetroMAE: retrieval-oriented pretraining of a compact biomedical language model for litera
+    #3 [2605.30966] score=0.139 | Reading Between the Citations: A Typed Claim Network for Scientific Literature
+    #4 [2608.28766] score=0.124 | Beyond Vector Search: Comparing Classical RAG with Hybrid GraphRAG for Climate Science Q\&A
+    #5 [2606.10381] score=0.122 | Agentic Hybrid RAG for Evidence-Grounded Muon Collider Analysis
+  Semantic top-5:
+    #1 [2608.28766] score=0.586 | Beyond Vector Search: Comparing Classical RAG with Hybrid GraphRAG for Climate Science Q\&A
+    #2 [2609.19601] score=0.551 | FootprintRAG: Visual Analytics for Evidence Context Refinement in RAG-based Scientific Literature Ex
+    #3 [2610.24659] score=0.533 | RAGit: Turning Document Preprocessing into an Experimental Variable for RAG
+    #4 [2610.11370] score=0.516 | RIT-RAG: Navigating Document Corpora with Retrieval-Induced Trees
+    #5 [2609.16519] score=0.515 | AquiLLM: Evaluating Faithfulness in Open-Weight RAG-LLM Systems for Scientific Research
+
+-----------------------------------------------------------------------------------------------
+[query_id 24] Retrieval-augmented generation privacy and data leakage
+-----------------------------------------------------------------------------------------------
+  TF-IDF top-5:
+    #1 [2611.28748] score=0.250 | Beyond Single-Turn Privacy: Training-Data Leakage in Conversational RAG
+    #2 [2605.17034] score=0.213 | Privacy Policy Enforcement Guardrails for Data-Sensitive Retrieval-Augmented Generation
+    #3 [2608.01311] score=0.143 | RH-RAG: Trustworthy Long-Form Generation for Privacy-Constrained Settings
+    #4 [2607.14811] score=0.118 | Is External Database Protection Static in Retrieval-Augmented Generation? Rethinking Privacy Preserv
+    #5 [2611.33890] score=0.109 | Privacy-Aware Adaptive Client Selection for Federated Retrieval-Augmented Generation
+  Semantic top-5:
+    #1 [2607.14811] score=0.674 | Is External Database Protection Static in Retrieval-Augmented Generation? Rethinking Privacy Preserv
+    #2 [2610.22297] score=0.673 | Private Retrieval Augmented Generation via Random Projection
+    #3 [2608.09001] score=0.624 | Mind the Hook: Source-Level Auditing of Privacy Defenses in Retrieval-Augmented Generation
+    #4 [2606.25533] score=0.618 | Security and Privacy in Retrieval-Augmented Generation: Architectures, Threats, Defenses, and Future
+    #5 [2611.14061] score=0.599 | Isolation Is Not Confidentiality: Security Boundaries of Geometric Access Control in RAG
+
+-----------------------------------------------------------------------------------------------
+[query_id 25] Adaptive retrieval-augmented generation
+-----------------------------------------------------------------------------------------------
+  TF-IDF top-5:
+    #1 [2609.36392] score=0.217 | ARCagent: An Adaptive Retrieval Calibration Agent for Clinical Question Answering
+    #2 [2612.25581] score=0.195 | Sentence Filtering for Adaptive Retrieval-Augmented Generation in Multi-Hop Question Answering
+    #3 [2610.16440] score=0.191 | ARMED: Adaptive Retrieval-Augmented Medication Recommendation
+    #4 [2609.02486] score=0.189 | ViSAR: Training-Free Adaptive-$k$ Retrieval for Document Visual Question Answering
+    #5 [2607.07380] score=0.182 | Interpretable Uncertainty for Adaptive Retrieval and Reasoning in Question Answering
+  Semantic top-5:
+    #1 [2611.30181] score=0.712 | Retrieval-Augmented Generation in the Agentic Era: Tradition, Present, and Prospect
+    #2 [2611.02810] score=0.682 | TRIO: Task Refinement with Individual Optimization for Retrieval-Augmented Generation
+    #3 [2611.31656] score=0.672 | BRAG: Bayesian Retrieval Augmented Generation
+    #4 [2605.25480] score=0.656 | Retrieval as Reasoning: Self-Evolving Agent-Native Retrieval via LLM-Wiki
+    #5 [2605.17989] score=0.656 | Predictive Prefetching for Retrieval-Augmented Generation
+
+-----------------------------------------------------------------------------------------------
+[query_id 26] RAG for multimodal vision-language tasks
+-----------------------------------------------------------------------------------------------
+  TF-IDF top-5:
+    #1 [2607.00685] score=0.129 | M2Note: Continual Evolution of Vision Language Models via Mistake Notebook Learning
+    #2 [2609.00866] score=0.127 | Benchmarking Vision-Language Models for Automated Pathology Diagnosis and Report Generation
+    #3 [2612.16247] score=0.122 | BadRoute: Content-Agnostic Backdoor Attacks on Vision-Language Retrieval-Augmented Generation
+    #4 [2611.08054] score=0.120 | NutriVisRAG: Multimodal Exemplar Grounding for Nutrient Estimation with Vision-Language Models
+    #5 [2607.16330] score=0.119 | Local Brushstroke Quality Assessment via Vision-Language Feedback
+  Semantic top-5:
+    #1 [2608.23176] score=0.578 | Evaluating Modern RAG: Textual, Multimodal, Dense, and Late Interaction Pipelines
+    #2 [2607.19830] score=0.575 | VizRAG: Enhancing Retrieval-Augmented Generation with Hypergraph Visualization
+    #3 [2606.28780] score=0.560 | Multimodal Graph RAG for Long-range Visually Rich Document Understanding
+    #4 [2610.03421] score=0.551 | CLIMB: Confidence-Guided Complementary Evidence for Multimodal Retrieval-Augmented Generation
+    #5 [2608.30163] score=0.549 | Doc-REFRAG: Rethinking Multimodal Document Retrieval-Augmented Generation
+
+-----------------------------------------------------------------------------------------------
+[query_id 27] Retrieval-augmented generation with citations and attribution
+-----------------------------------------------------------------------------------------------
+  TF-IDF top-5:
+    #1 [2606.28358] score=0.204 | How Do LLMs Cite? A Mechanistic Interpretation of Attribution in Retrieval-Augmented Generation
+    #2 [2609.14245] score=0.174 | The Attribution-Compression Frontier in Retrieval-Augmented Generation
+    #3 [2607.09349] score=0.157 | Deceptive Grounding: Entity Attribution Failure in Clinical Retrieval-Augmented Generation
+    #4 [2611.17161] score=0.154 | Cited but Unused: Parametric Provenance in Retrieval-Augmented Generation
+    #5 [2606.03728] score=0.140 | Re-Ranking Through an Attribution Lens for Citation Quality in Legal QA
+  Semantic top-5:
+    #1 [2609.14245] score=0.666 | The Attribution-Compression Frontier in Retrieval-Augmented Generation
+    #2 [2607.14400] score=0.655 | DS@GT ARC at LongEval: Citation Integrity and Factual Grounding in Scientific QA
+    #3 [2612.07324] score=0.644 | From RAGs to rich responses. Enhancing LLM reliability through retrieval-augmented generation
+    #4 [2606.28358] score=0.637 | How Do LLMs Cite? A Mechanistic Interpretation of Attribution in Retrieval-Augmented Generation
+    #5 [2612.19069] score=0.627 | PoliRAG-Bench: A Multi-Domain Benchmark for Citation-Aware Retrieval-Augmented Generation in Polish
+
+-----------------------------------------------------------------------------------------------
+[query_id 28] Comparative study RAG vs fine-tuning for knowledge injection
+-----------------------------------------------------------------------------------------------
+  TF-IDF top-5:
+    #1 [2608.01630] score=0.128 | RING: Retrieval-Internalized Generation for Continual Large-Scale Knowledge Injection
+    #2 [2606.14243] score=0.125 | Decoupled Mixture-of-Experts for Parametric Knowledge Injection
+    #3 [2610.02542] score=0.119 | How To Train Your World Model: Fine-tuning vs RAG for LM-based World Modeling
+    #4 [2609.12576] score=0.115 | A Retrieval-Augmented Automated Stakeholder for Requirements Elicitation Education: A Comparative St
+    #5 [2606.00062] score=0.112 | Graph-Augmented Retrieval for Cross-Entity Financial Sentiment Analysis: A Comparative Study
+  Semantic top-5:
+    #1 [2612.10638] score=0.560 | Student-Aware Distillation for Retrieval-Augmented Generation via Joint Fine-Tuning
+    #2 [2611.30588] score=0.532 | SuSi-RAG: A Hybrid Graph RAG for Equipment Maintenance
+    #3 [2610.04691] score=0.528 | RAGStress: A controlled benchmark for evaluating retrieval-augmented generation under knowledge-base
+    #4 [2607.16604] score=0.507 | Controlled Evaluation of Graph and Multimodal Augmentation in RAG for Document Question Answering
+    #5 [2605.25641] score=0.502 | Iterate Until Retrieved: Factual Nugget Optimization for Discoverable Continual Corrections in Agent
+
+-----------------------------------------------------------------------------------------------
+[query_id 29] Retrieval-augmented generation for low-resource languages
+-----------------------------------------------------------------------------------------------
+  TF-IDF top-5:
+    #1 [2610.00406] score=0.335 | LLM-as-a-Judge for Low-Resource Languages: Adapting Ragas and Comparative Ranking for Romanian
+    #2 [2611.06170] score=0.306 | AssameseLM-E2B: An Open-Weight Assamese Language Model for Efficient Consumer-Grade Deployment
+    #3 [2608.15547] score=0.258 | BengaliMCQ: Automatic Generation and Answer Prediction of Academic Multiple-Choice Questions in a Lo
+    #4 [2606.26003] score=0.226 | Dziri Voicebot: An End-to-End Low-Resource Speech-to-Speech Conversational System for Algerian Diale
+    #5 [2605.22203] score=0.221 | Evaluation of Chunking Strategies for Effective Text Embedding in Low-Resource Language on Agricultu
+  Semantic top-5:
+    #1 [2606.30062] score=0.692 | Little Brains, Big Feats: Exploring Compact Language Models
+    #2 [2611.30181] score=0.654 | Retrieval-Augmented Generation in the Agentic Era: Tradition, Present, and Prospect
+    #3 [2605.27445] score=0.642 | RAGe: A Retrieval-Augmented Generation Evaluation Framework
+    #4 [2608.00658] score=0.641 | Select-And-Extract: A Lightweight Plugin for Retrieval-Augmented Generation
+    #5 [2605.17989] score=0.624 | Predictive Prefetching for Retrieval-Augmented Generation
+
+-----------------------------------------------------------------------------------------------
+[query_id 30] RAG with re-ranker cross-encoders
+-----------------------------------------------------------------------------------------------
+  TF-IDF top-5:
+    #1 [2607.11933] score=0.266 | Transforming LLMs into Efficient Cross-Encoders via Knowledge Distillation for RAG Reranking
+    #2 [2609.27213] score=0.141 | BoundaryMORPH: Budgeted Reranking via Active Set Selection for Diffuse Retrieval
+    #3 [2612.06892] score=0.103 | Reranking Misses the Bridge: Diagnosing Multi-Hop RAG Failures with Grounded-Bridge Reranking
+    #4 [2612.05414] score=0.095 | Ontology-RAG: Zero-LLM-Index Subject-Document Ontologies and Receiver-Typed VirtualSet Traversal for
+    #5 [2606.04240] score=0.076 | Overview of the EReL@MIR 2025 Multimodal Document Retrieval Challenge (Track 1)
+  Semantic top-5:
+    #1 [2607.11933] score=0.523 | Transforming LLMs into Efficient Cross-Encoders via Knowledge Distillation for RAG Reranking
+    #2 [2606.14269] score=0.441 | ScoreGate: Adaptive Chunk Selection for Retrieval-Augmented Generation via Dual-Score Statistical Fu
+    #3 [2606.28737] score=0.422 | 5ting at SemEval-2026 Task 8: Strong End-to-End Multi-Turn RAG via LLM-Based Reranking and Faithfuln
+    #4 [2611.19862] score=0.422 | Bioformer-RetroMAE: retrieval-oriented pretraining of a compact biomedical language model for litera
+    #5 [2608.09331] score=0.420 | RAG-Audio: Retrieval-Augmented Generation for Faithful Brain-to-Audio Reconstruction
+
+-----------------------------------------------------------------------------------------------
+[query_id 31] Retrieval-augmented generation for tabular data
+-----------------------------------------------------------------------------------------------
+  TF-IDF top-5:
+    #1 [2605.30289] score=0.203 | Statistical Embeddings for Similarity, Retrieval, and Interpretable Alignment of Numeric Tabular Dat
+    #2 [2607.09682] score=0.109 | AuditWeave: A Tamper-Evident, Auditor-Navigable Evidence Layer for AI-Assisted and Data-Transformati
+    #3 [2607.12310] score=0.103 | LakeQuest: A Three-Domain Benchmark for Grounded Question Answering across Data Lakes
+    #4 [2610.28641] score=0.103 | Transaction Foundation Models for Retrieval-Augmented Generation over Financial Transaction Data: A 
+    #5 [2608.12335] score=0.102 | HC-RAG: Evidence-Centric Retrieval-Augmented Generation over Heterogeneous Financial Filings
+  Semantic top-5:
+    #1 [2610.07622] score=0.624 | DBRAG: Multi-Table Retrieval-Augmented Generation for Complex Database Queries
+    #2 [2612.03623] score=0.535 | Web-to-Table: A Comparison of RAG Pipelines for Web-based Table Completion
+    #3 [2607.26071] score=0.535 | GuidedRAG: Semantic Steering of Retrieval-Augmented Generation
+    #4 [2605.27445] score=0.526 | RAGe: A Retrieval-Augmented Generation Evaluation Framework
+    #5 [2611.02810] score=0.524 | TRIO: Task Refinement with Individual Optimization for Retrieval-Augmented Generation
+
+-----------------------------------------------------------------------------------------------
+[query_id 32] RAG latency and throughput optimization
+-----------------------------------------------------------------------------------------------
+  TF-IDF top-5:
+    #1 [2612.13965] score=0.148 | Aldebaran: Algorithm-system Co-design via Micro-cluster Balancing and Adaptive Query Searching for R
+    #2 [2608.12812] score=0.133 | A Comprehensive Empirical Evaluation of Vector Database Systems for Approximate Nearest Neighbor Sea
+    #3 [2611.38297] score=0.118 | Where Should the Vectors Live? Locality-Aware Retrieval for RAG on Geo-Distributed SQL
+    #4 [2610.26960] score=0.111 | VS-Flash: Harnessing Vector Search with Computational Memory-Semantic Flash
+    #5 [2609.19657] score=0.110 | PrefixBench-H100: Characterizing Prefix Reuse and Time-to-First-Token in H100 LLM Serving
+  Semantic top-5:
+    #1 [2612.17376] score=0.435 | RAGNMP: Leveraging Elimination Tree to Accelerate RAG with Near-Memory Processing
+    #2 [2608.15171] score=0.410 | P-PAS: Prefill-Pressure Adaptive Scheduling for Long-Context LLM Serving
+    #3 [2606.11257] score=0.408 | Energy-Efficient On-Device RAG on a Mobile NPU: System Design and Benchmark on Snapdragon X Elite
+    #4 [2608.03487] score=0.407 | RAG-Stack: Co-Optimizing RAG Serving Performance and Quality
+    #5 [2611.14924] score=0.402 | Edge-Native Multimodal RAG: Hardware-Aware Quantization and Architectural Optimization for Consumer 
+
+-----------------------------------------------------------------------------------------------
+[query_id 33] Retrieval-augmented generation for news and temporal QA
+-----------------------------------------------------------------------------------------------
+  TF-IDF top-5:
+    #1 [2609.09569] score=0.254 | Reproducing Omitted Temporal Expressions in Japanese News for Retrieval-Augmented Applications
+    #2 [2608.19526] score=0.146 | Automated Summarization of Financial News Using Large Language Models and Retrieval-Augmented Genera
+    #3 [2605.31377] score=0.142 | DynaTree: Dynamic Agentic Retrieval Tree for Time-Sensitive News Retrieval
+    #4 [2609.22246] score=0.141 | The Corroboration Illusion: When More News Makes LLM Forecasts Less True
+    #5 [2607.20560] score=0.129 | Chronofy: A Temporal-Logical Decay Architecture for Information Validity in Time-Aware Retrieval-Aug
+  Semantic top-5:
+    #1 [2611.30181] score=0.658 | Retrieval-Augmented Generation in the Agentic Era: Tradition, Present, and Prospect
+    #2 [2609.23880] score=0.644 | Q-TIE: A Lightweight and Generalizable Re-ranking Framework for Temporal Information Retrieval
+    #3 [2606.04127] score=0.629 | When Retrieval Doesn't Help: A Large-Scale Study of Biomedical RAG
+    #4 [2609.11572] score=0.615 | TimelyRAG: Semantic-Temporal Hybrid Retrieval for Time-Critical Question Answering in Overlapping-Ev
+    #5 [2607.01659] score=0.611 | Development of a Retrieval-Augmented Generation Virtual Assistant for Enhanced Information Discovery
+
+-----------------------------------------------------------------------------------------------
+[query_id 34] RAG for enterprise knowledge bases
+-----------------------------------------------------------------------------------------------
+  TF-IDF top-5:
+    #1 [2607.22571] score=0.219 | SCAIR: Schema-Conditioned Agentic Iterative Reasoning for Enterprise Knowledge Graphs
+    #2 [2608.07994] score=0.205 | VDGR-RAG: Vectors, Directories, Graphs, and Reflection Are All You Need for Unified Reasoning over H
+    #3 [2608.22081] score=0.199 | W-RAG: Source-Aware Retrieval for Enterprise Document Generation from Heterogeneous Knowledge Bases
+    #4 [2609.24220] score=0.149 | Document Retrieval-Aware Chunking (D-RAC): Universal Retrieval-Aware Ingestion of Enterprise Documen
+    #5 [2612.30830] score=0.145 | Training-Free Speedup for Retrieval-Augmented Generation with Staged Parallel Speculation
+  Semantic top-5:
+    #1 [2608.07994] score=0.648 | VDGR-RAG: Vectors, Directories, Graphs, and Reflection Are All You Need for Unified Reasoning over H
+    #2 [2610.37728] score=0.613 | Beyond Similarity Search: Knowledge Graph Metadata Enrichment for Enterprise Retrieval-Augmented Gen
+    #3 [2609.01617] score=0.578 | Hybrid Retrieval-Augmented Generation with Knowledge Graph Expansion, RRF Fusion, and Per-Chunk Grou
+    #4 [2611.30588] score=0.543 | SuSi-RAG: A Hybrid Graph RAG for Equipment Maintenance
+    #5 [2608.29753] score=0.536 | PAGE-RAG: Provenance-Aware Graph Evidence Promotion for Fixed-Budget Multi-hop Retrieval-Augmented G
+
+-----------------------------------------------------------------------------------------------
+[query_id 35] Retrieval-augmented generation robustness to noisy retrieval
+-----------------------------------------------------------------------------------------------
+  TF-IDF top-5:
+    #1 [2612.01132] score=0.159 | Mitigating Knowledge Conflicts in Retrieval-Augmented Generation via Inference-Time Representation E
+    #2 [2608.15056] score=0.143 | GraphLoom: Reliability-Calibrated Graph Evidence Routing for Multimodal KG-RAG
+    #3 [2611.17788] score=0.139 | RAG-FGO: Dynamic Optimization of Query-Rewriting Agents for Generative RAG
+    #4 [2607.03615] score=0.124 | The Powerless Noise: How Experimental Settings Shape the Reported Power of Noise
+    #5 [2607.16431] score=0.109 | RIMS: Preference Optimization via Smoothed Multi-pair Aggregation for Small-Scale LLM Retrieval-Augm
+  Semantic top-5:
+    #1 [2607.03615] score=0.595 | The Powerless Noise: How Experimental Settings Shape the Reported Power of Noise
+    #2 [2606.28337] score=0.575 | A Systems-Level Analysis of Sensitivity, Robustness, and Stability in Retrieval-Augmented Generation
+    #3 [2606.28330] score=0.574 | High-Dimensional Concentration and Retrieval Instability in Embedding Spaces: Implications for Retri
+    #4 [2611.31656] score=0.573 | BRAG: Bayesian Retrieval Augmented Generation
+    #5 [2611.30181] score=0.559 | Retrieval-Augmented Generation in the Agentic Era: Tradition, Present, and Prospect
+
+-----------------------------------------------------------------------------------------------
+[query_id 36] RAG for mathematical reasoning
+-----------------------------------------------------------------------------------------------
+  TF-IDF top-5:
+    #1 [2606.13680] score=0.150 | Learning to Reason by Analogy via Retrieval-Augmented Reinforcement Fine-Tuning
+    #2 [2606.24902] score=0.130 | Failure Modes of Large Language Models on Research-Level Mathematics: A Taxonomy and an Empirical Ch
+    #3 [2608.11967] score=0.116 | LoongReflect: Boosting Long-Horizon Reflection in Search Agents via Global Perspective Distillation
+    #4 [2609.14572] score=0.085 | AlgoRAG: Retrieval-Augmented Generation for Theoretical Computer Science Education -- A Comprehensiv
+    #5 [2609.06127] score=0.080 | PAGR: Proof-Carrying Algebraic-Geometric Retrieval: A Quiver-, Provenance-, and Sheaf-Theoretic Fram
+  Semantic top-5:
+    #1 [2610.36335] score=0.410 | OA-RAG: Ontology-based Agentic RAG for Faithful LLM Reasoning
+    #2 [2611.11771] score=0.399 | ARMOR: Adaptive Curriculum Meta-Learning for Noise-Robust RAG Reasoning
+    #3 [2606.24902] score=0.397 | Failure Modes of Large Language Models on Research-Level Mathematics: A Taxonomy and an Empirical Ch
+    #4 [2610.23226] score=0.380 | Characterising and Analysing Retrieval-Augmented Generation Techniques
+    #5 [2612.06456] score=0.371 | Evidential Graph Reasoning for LLM Factuality: A Belief-Function Fusion of Retrieved Triples
+
+-----------------------------------------------------------------------------------------------
+[query_id 37] Retrieval-augmented generation with query routing
+-----------------------------------------------------------------------------------------------
+  TF-IDF top-5:
+    #1 [2612.27538] score=0.153 | What Did You Retrieve? Recovering Query Routing from Shared RAG Vector Indices
+    #2 [2611.07928] score=0.129 | ZeroRAG: Adaptive Semantic Peer Routing for Decentralized Retrieval-Augmented Generation
+    #3 [2606.28367] score=0.115 | Beyond the Reranker: Do RAG Retrieval Enhancements Help Once a Strong Reranker Is Present?
+    #4 [2608.26292] score=0.105 | On Scope Classification and Current Knowledge-Editing Benchmarks: A Negative Result, with INLAY as a
+    #5 [2608.28624] score=0.090 | MA-RAG: Multi-Agent Retrieval-Augmented Generation for Query-Driven Summarization of Longitudinal Pa
+  Semantic top-5:
+    #1 [2609.17012] score=0.693 | ORDER: Task-Conditioned Routing for Retrieval-Augmented Generation
+    #2 [2609.17709] score=0.671 | One Size Does Not Fit All! Dynamic Retriever and Generator Selection for RAG
+    #3 [2611.31656] score=0.665 | BRAG: Bayesian Retrieval Augmented Generation
+    #4 [2609.10239] score=0.660 | LiteRAG: Cost-Efficient Graph-Based Retrieval-Augmented Generation
+    #5 [2611.17788] score=0.646 | RAG-FGO: Dynamic Optimization of Query-Rewriting Agents for Generative RAG
+
+-----------------------------------------------------------------------------------------------
+[query_id 38] RAG for product recommendation
+-----------------------------------------------------------------------------------------------
+  TF-IDF top-5:
+    #1 [2610.37962] score=0.153 | Statistical Detection of Positional Bias in LLM-Based Recommender Systems: Methodologies and Empiric
+    #2 [2611.24998] score=0.138 | From Industrial Product Documentation to Automated Digital Product Passport Generation: An Experimen
+    #3 [2612.08469] score=0.130 | LongShot: Query-Aware Embedding Spaces for Long-Tailed Image Search in Multimodal Retrieval-Augmente
+    #4 [2610.16440] score=0.129 | ARMED: Adaptive Retrieval-Augmented Medication Recommendation
+    #5 [2610.11375] score=0.124 | Personalization Matters: Long-Horizon Conversation Agent with User-Centric Information in Online Sho
+  Semantic top-5:
+    #1 [2610.23226] score=0.452 | Characterising and Analysing Retrieval-Augmented Generation Techniques
+    #2 [2611.30588] score=0.386 | SuSi-RAG: A Hybrid Graph RAG for Equipment Maintenance
+    #3 [2608.03487] score=0.385 | RAG-Stack: Co-Optimizing RAG Serving Performance and Quality
+    #4 [2609.05116] score=0.373 | Beyond Maintenance Manual Multimodal RAG: Suggesting What Tool
+    #5 [2610.24659] score=0.371 | RAGit: Turning Document Preprocessing into an Experimental Variable for RAG
+
+-----------------------------------------------------------------------------------------------
+[query_id 39] Retrieval-augmented generation with user feedback
+-----------------------------------------------------------------------------------------------
+  TF-IDF top-5:
+    #1 [2607.11267] score=0.266 | Enhancing LLMs through human feedback: a journey towards self-improvement
+    #2 [2609.00543] score=0.180 | Feedback-Assisted Trust Propagation over Document Relation Graphs for Retrieval-Augmented Generation
+    #3 [2609.05110] score=0.153 | Embedding Surgery: Localized Updates for Adaptive Ranking Correction in Dense Retrieval
+    #4 [2609.37749] score=0.111 | Towards Semi-Automatically Comparing Keyword-Based and Semantic Search Accuracy
+    #5 [2606.09160] score=0.101 | Crop Recommendation and Agricultural Query Answering System Using Spatio-Temporal Graph Neural Netwo
+  Semantic top-5:
+    #1 [2607.11267] score=0.709 | Enhancing LLMs through human feedback: a journey towards self-improvement
+    #2 [2611.02810] score=0.664 | TRIO: Task Refinement with Individual Optimization for Retrieval-Augmented Generation
+    #3 [2611.30181] score=0.661 | Retrieval-Augmented Generation in the Agentic Era: Tradition, Present, and Prospect
+    #4 [2606.14817] score=0.643 | Combining Retrieval-Augmented Text Generation with LLMs for Reading Content Recommendations
+    #5 [2610.01936] score=0.637 | Rethinking Knowledge Retrieval for Generation: A Survey on RAG Architectures and Applications
+
+-----------------------------------------------------------------------------------------------
+[query_id 40] Limitations and failure modes of retrieval-augmented generation
+-----------------------------------------------------------------------------------------------
+  TF-IDF top-5:
+    #1 [2606.24902] score=0.183 | Failure Modes of Large Language Models on Research-Level Mathematics: A Taxonomy and an Empirical Ch
+    #2 [2608.00658] score=0.179 | Select-And-Extract: A Lightweight Plugin for Retrieval-Augmented Generation
+    #3 [2607.02116] score=0.130 | ContextNest: Verifiable Context Governance for Autonomous AI Agent
+    #4 [2611.14263] score=0.129 | Chain of Physics: Supporting Fault Diagnosis with Engineering-Inspired Large Language Model Reasonin
+    #5 [2610.35094] score=0.116 | RAGing Against Misogyny: Improving Implicit Misogyny Explanations
+  Semantic top-5:
+    #1 [2611.30181] score=0.677 | Retrieval-Augmented Generation in the Agentic Era: Tradition, Present, and Prospect
+    #2 [2606.28337] score=0.638 | A Systems-Level Analysis of Sensitivity, Robustness, and Stability in Retrieval-Augmented Generation
+    #3 [2605.27445] score=0.596 | RAGe: A Retrieval-Augmented Generation Evaluation Framework
+    #4 [2610.40409] score=0.596 | Retrieving from Your Own Mistakes: On-Policy Training of Embedding Models for Multi-Hop Retrieval-Au
+    #5 [2610.21184] score=0.591 | Beyond Retrieval Failure: Understanding Why LLMs Miss Evidence in Multi-Hop RAG
