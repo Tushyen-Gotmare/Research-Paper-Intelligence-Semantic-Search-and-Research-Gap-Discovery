@@ -168,14 +168,7 @@ The project follows a modular, single-machine architecture. Each component has a
 - 8 GB RAM (recommended)
 - Internet connection (for initial arXiv data collection and model download)
 
-### Step 1: Clone or download the project
-
-```bash
-# If you have the project folder, navigate to it:
-cd "D:\Research Paper Intelligence Semantic Search and Research Gap Discovery"
-```
-
-### Step 2: Install dependencies
+### Step 1: Install dependencies
 
 ```bash
 pip install -r requirements.txt
