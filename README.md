@@ -39,6 +39,16 @@ The system includes a complete experimental evaluation pipeline with human-label
 
 A Streamlit web interface provides an easy-to-use demonstration suitable for portfolio showcases and interviews.
 
+## Demo
+
+See the app in action:
+
+| Search Interface | Search Results Comparison |
+|:---:|:---:|
+| ![Streamlit search interface](images/screenshots/1.screenshot-2026-12-22-104044.png) | ![TF-IDF vs Semantic results](images/screenshots/2.screenshot-2026-12-22-103847.png) |
+
+*Left: Natural-language search input with method selection. Right: Top-5 results from both TF-IDF and semantic retrieval side-by-side with scores, abstracts, and paper links.*
+
 ---
 
 ## Problem Statement
